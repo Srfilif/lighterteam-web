@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lighterteamprojects.pages.dev/sitemap.xml
